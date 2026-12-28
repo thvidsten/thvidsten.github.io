@@ -19,37 +19,9 @@ I love developing my own recipes for the annual department bake off, for the Min
 <img src="/assets/images/wafflemacarons.jpeg" alt="Norwegian Waffle Macarons with Brown Cheese Caramel" width="300">
   
 * [Honey Cakes with Browned-Butter Frosting and Apricot Jam](/recipes/honeyapricotcake.md/)
+<img src="/assets/images/apricothoneycakes.png" alt="Honey Cakes with Browned-Butter Frosting and Apricot Jam" width="300">
+
 * [Corn and Blueberry Sandwich Cookies](/recipes/cornblueberrycookies.md/)
-
-
-## Honey Cakes with Browned-Butter Frosting and Apricot Jam
-Winner of 2026 "Technical Difficulty" Award at the Political Science Dept. Bake Off
-**Prep time:** 15 mins | **Cook time:** 30 mins | **Servings:** 4
-
-**Ingredients**
-* 1 cup [ingredient]
-* 2 tbsp [ingredient]
-
-**Instructions**
-1. First step.
-2. Second step.
-3. Third step.
-
----
-
-## Corn and Blueberry Sandwich Cookies
-Winner of 2025 "Flavor Mastery" Award at the Political Science Dept. Bake Off
-* **Prep time:** 10 mins | **Cook time:** 20 mins | **Servings:** 2
-
-**Ingredients**
-* 
-* 
-
-**Instructions**
-1. First step.
-2. Second step.
-
----
-
+<img src="/assets/images/cornblueberrycookies.png" alt="Corn and Blueberry Sandwich Cookies" width="300">
 
 
