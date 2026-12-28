@@ -39,7 +39,7 @@ Winner of 2025 "Flavor Mastery" Award at the Political Science Dept. Bake Off
 ---
 
 ## Blueberry Lemon Curd Bars
-![Blueberry Lemon Curd Bars](/assets/images/blueberrybars.jpeg)
+![Blueberry Lemon Curd Bars](/assets/images/blueberrybars.jpg)
 Winner of 2024 "Best Overall Bake" Award at the Political Science Dept. Bake Off
 * **Prep time:** 15 mins | **Cook time:** 40 mins | **Servings:** 12 small bars
 
@@ -107,6 +107,7 @@ Scored a 93/100 at the 2026 Minnesota State Fair
 5. Store completed macarons in the fridge for at least 12 hours before serving -- they last up to a week in the fridge.
 
 Note: Use https://food52.com/recipes/85471-best-chocolate-macaron-recipe as a guide for technique!
+
 ---
 
 ## Loaded Baked Potato Scones
