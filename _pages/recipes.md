@@ -9,8 +9,8 @@ toc_sticky: true
 
 I love developing my own recipes for the annual department bake off, for the Minnesota State Fair, and for my annual 10-course Oscars Dinner Party where each Best Picture nominee gets a themed dish. Here are some of my favorites!
 
-* [Blueberry Lemon Bars](/recipes/blueberrybars/)
-
+* [Blueberry Lemon Bars](/recipes/blueberrybars.md/)
+* [Loaded Baked Potato Scones](/recipes/potatoscones.md/)
 
 
 ## Honey Cakes with Browned-Butter Frosting and Apricot Jam
