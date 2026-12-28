@@ -5,6 +5,12 @@ layout: single
 author_profile: true
 ---
 
+<style>
+.page__title {
+  text-align: center;
+}
+</style>
+
 ### <span style="color: #665FD1;">Publications</span>
 
 1. Myers, C. Daniel and Hvidsten, Taylor. Who is the Party? The Effect of Counter-Stereotypical Partisan Exemplars on Inter-Party Stereotypes and Affect. *Political Behavior* (2024). [https://doi.org/10.1007/s11109-024-09991-1](https://doi.org/10.1007/s11109-024-09991-1)
@@ -35,4 +41,11 @@ After the 2024 U.S. presidential election, many pundits identified podcasters an
 2. "Moral Issues and Conservative Political Identity Change" with Paul Goren. *Under review.*
 
 3. "He Said, She Said, He Said: Topic Modeling with Transcripts with Multiple Speakers" with Jane Sumner and Sarah Musgrave.
+
+
+### <span style="color: #665FD1;">Research Groups</span>
+
+As a student in the [Political Psychology PhD minor](https://cla.umn.edu/political-psychology), I attend a weekly proseminar meeting with students and faculty in political science, psychology, mass communications, and occasionally other departments. This interdisciplinary group is a venue for valuable feedback on works in progress as well as high-quality data collection through the recurring election year panel studies. In 2026-2027 I co-organized the implementation of this multi-investigator three-wave panel study. I programmed Qualtrics surveys, facilitated IRB applications and approval, and managed student and faculty survey modules. 
+
+I also greatly enjoy participating in the UMN [Media and Politics Research Group](https://hubbardschool.umn.edu/graduate/faculty-research/research-opportunities) which aims to facilitate early-stage project workshops across interdisciplinary scholars working in the realm of political communications. 
 
