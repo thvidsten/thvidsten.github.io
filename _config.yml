@@ -59,7 +59,7 @@ plugins:
 
 author:
   name   : "Taylor Hvidsten"
-  avatar : "/assets/images/Hvidsten.jpg"
+  avatar : "/assets/images/Hvidsten.jpeg"
   bio    : "PhD Candidate at the University of Minnesota studying political communication and social media."
   links:
     - label: "University Website"
