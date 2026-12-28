@@ -3,8 +3,6 @@ title: "Recipes"
 permalink: /recipes/
 layout: single
 author_profile: true
-toc: true
-toc_sticky: true
 ---
 
 I love developing my own recipes for the annual department bake off, for the Minnesota State Fair, and for my annual 10-course Oscars Dinner Party where each Best Picture nominee gets a themed dish. Here are some of my favorites!
