@@ -1,14 +1,15 @@
+---
 title: "Blueberry Lemon Curd Bars"
 permalink: /recipes/blueberrybars
 layout: single
 author_profile: true
+---
 
-[← Back to all recipes](/recipes/)
-
-## Blueberry Lemon Curd Bars
 ![Blueberry Lemon Curd Bars](/assets/images/blueberrybars.jpg)
+
 Winner of 2024 "Best Overall Bake" Award at the Political Science Dept. Bake Off
-* **Prep time:** 15 mins | **Cook time:** 40 mins | **Servings:** 12 small bars
+
+**Prep time:** 15 mins | **Cook time:** 40 mins | **Servings:** 12 small bars
 
 **Ingredients**
 * 1 batch of blueberry curd (https://buttermilkbysam.com/blueberry-curd/)
@@ -25,4 +26,7 @@ Winner of 2024 "Best Overall Bake" Award at the Political Science Dept. Bake Off
 4. Add flour and mix until incorporated, then press into the prepared 9x9 pan until it's evenly distributed and compressed.
 5. Bake 17-20 minutes until just turning golden on the edges.
 6. Pour prepared curd onto the hot crust then return to the oven for 18-20 minutes until the edges of the curd are set and it just slightly wiggles in the middle.
-7. Cool for an hour on the counter, then refrigerate for at least 4 hours or until the next day.  
+7. Cool for an hour on the counter, then refrigerate for at least 4 hours or until the next day.
+
+[← Back to all recipes](/recipes/)
+
