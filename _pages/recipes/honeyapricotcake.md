@@ -5,7 +5,7 @@ layout: single
 author_profile: true
 ---
 
-![Honey Cakes with Browned-Butter Frosting and Apricot Jam](/assets/images/potatoscones.JPG)
+![Honey Cakes with Browned-Butter Frosting and Apricot Jam](/assets/images/apricothoneycakes.png)
 
 Winner of 2026 "Technical Difficulty" Award at the Political Science Department Bake Off
 
