@@ -1,9 +1,11 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
   - title: "About"
     url: /about/
+  - title: "C.V."
+    url: /cv/
+  - title: "Research"
+    url: /research/
+  - title: "Data"
+    url: /data/
+  - title: "Recipes"
+    url: /recipies/
