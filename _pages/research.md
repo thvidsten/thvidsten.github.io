@@ -1,1 +1,39 @@
+---
+title: "Research"
+permalink: /research/
+layout: single
+author_profile: true
+---
 
+## Publications
+
+1. Myers, C. Daniel and Hvidsten, Taylor. Who is the Party? The Effect of Counter-Stereotypical Partisan Exemplars on Inter-Party Stereotypes and Affect. *Political Behavior* (2024). [https://doi.org/10.1007/s11109-024-09991-1](https://doi.org/10.1007/s11109-024-09991-1)
+
+## Dissertation Chapters
+
+### Is Politics a “Friend of the Pod”?: Incidental Exposure to Politics Across the Podcast Environment
+
+[Read the working paper!](#)
+
+This dissertation chapter uses topic modeling to identify common subjects of political discussion on both political and ostensibly nonpolitical podcasts surrounding the 2024 U.S. presidential election and how frequently they appear across different types of podcasts. I transcribe and analyze over 3 million English-language podcast full-length episodes from September 1, 2024 to December 1, 2024. *Presented at the 2026 Midwest Political Science Association meeting and the 2026 American Political Science Association meeting.*
+
+### Testing the Strength of Partisan Policy Cues Against Cues from Trusted Influencers
+
+After the 2024 U.S. presidential election, many pundits identified podcasters and social media influencers as potential sources of political information and persuasion. But how persuasive can these influencers be in the political domain? I use a crossover survey experiment (where respondents are exposed to all possible treatments) to test the relative persuasive power of in-party policy cues against a similar policy cue from a trusted, respondent-supplied influencer. The experiment is pre-registered on OSF: [https://osf.io/a9hs2/overview?view_only=027d0ab212b34864a6375b708a71ec4f]
+
+### Measuring Parasocial Relationships: The 8-item Parasocial Relationships in Social Media (PRISM) scale
+
+In this chapter, I develop a short-form (8-item) version of Boyd, Morrow, and Racconi's [(2022)](#) multifactor Parasocial Relationships in Social Media (PRISM) scale. The 8-item scale performs just as well as the original 22-item scale and consists of four 2-item subscales: interest in, interaction with, knowledge of, and identification with. The PRISM scale utilizes respondent-supplied targets, meaning survey respondents report an influencer or social media account they feel close to and this name is added into the scale items, to accurately measure parasocial relationships with a liked target. The measure could also be used with a pre-supplied target such as a politician, political media influencer, or popular podcaster like Joe Rogan. [View the 8-item scale.](/prismscale/) 
+
+## Additional Working Papers
+
+1. "Politics Through a National Lens: Evaluating the Effect of Local vs. National News Coverage of Congress Using a Panel Experiment" with C. Daniel Myers. *Under review.*
+  <!-- 
+  [https://osf.io/preprints/osf/5zrjp_v1](https://osf.io/preprints/osf/5zrjp_v1) 
+  -->
+
+2. "Moral Issues and Conservative Political Identity Change" with Paul Goren. *Under review.*
+
+3. "He Said, She Said, He Said: Topic Modeling with Transcripts with Multiple Speakers" with Jane Sumner and Sarah Musgrave.
+
+```[cite: 3]
