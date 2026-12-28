@@ -1,6 +1,6 @@
 ---
 title: "Research"
-permalink: /research/prism_scale
+permalink: /research/prism_scale/
 layout: single
 author_profile: true
 ---
