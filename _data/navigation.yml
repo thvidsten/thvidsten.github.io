@@ -1,6 +1,6 @@
 main:
  - title: "Home"
-   url: index.md/
+   url: /
   - title: "C.V."
     url: /cv/
   - title: "Research"
