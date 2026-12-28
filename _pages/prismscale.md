@@ -5,7 +5,7 @@ layout: single
 author_profile: true
 ---
 
-## 8-Item Parasocial Relationships in Social Media (PRISM) Scale
+## 8-Item Parasocial Relationships in Social Media (PRISM) Scale 
 
 ### Supply Question
 
