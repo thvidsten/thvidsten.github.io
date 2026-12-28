@@ -9,6 +9,10 @@ toc_sticky: true
 
 I love developing my own recipes for the annual department bake off, for the Minnesota State Fair, and for my annual 10-course Oscars Dinner Party where each Best Picture nominee gets a themed dish. Here are some of my favorites!
 
+*[Blueberry Lemon Bars](/recipes/blueberrybars/)
+
+
+
 ## Honey Cakes with Browned-Butter Frosting and Apricot Jam
 Winner of 2026 "Technical Difficulty" Award at the Political Science Dept. Bake Off
 **Prep time:** 15 mins | **Cook time:** 30 mins | **Servings:** 4
@@ -35,30 +39,6 @@ Winner of 2025 "Flavor Mastery" Award at the Political Science Dept. Bake Off
 **Instructions**
 1. First step.
 2. Second step.
-
----
-
-## Blueberry Lemon Curd Bars
-![Blueberry Lemon Curd Bars](/assets/images/blueberrybars.jpg)
-Winner of 2024 "Best Overall Bake" Award at the Political Science Dept. Bake Off
-* **Prep time:** 15 mins | **Cook time:** 40 mins | **Servings:** 12 small bars
-
-**Ingredients**
-* 1 batch of blueberry curd (https://buttermilkbysam.com/blueberry-curd/)
-* 1.5 tablespoons finely grated lemon zest (from 1-2 large lemons)
-* 1/4 cup granulated sugar
-* 12 tablespoons (1 1/2 sticks) unsalted butter, room temperature
-* 1/2 teaspoon, kosher salt
-* 1 3/4 cups all-purpose flour
-
-**Instructions**
-1. Line a 9x9in baking tray with parchment going up all sides of the pan. Preheat oven to 350F. 
-2. Mix the lemon zest with the granulated sugar, whisking or rubbing it in with your fingers to release all the lemon oils.
-3. Add the butter and salt, mix to incorporate with a rubber spatula or a paddle attachment on a stand mixer.
-4. Add flour and mix until incorporated, then press into the prepared 9x9 pan until it's evenly distributed and compressed.
-5. Bake 17-20 minutes until just turning golden on the edges.
-6. Pour prepared curd onto the hot crust then return to the oven for 18-20 minutes until the edges of the curd are set and it just slightly wiggles in the middle.
-7. Cool for an hour on the counter, then refrigerate for at least 4 hours or until the next day.  
 
 ---
 
