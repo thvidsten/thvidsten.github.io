@@ -16,27 +16,27 @@ If you can't remember the person's name or username you may look it up or check 
 
 #### Interest in
 
-*“I am interested in NAME.”
+* “I am interested in NAME.”
 
-*“I look forward to seeing NAME’s content.”
+* “I look forward to seeing NAME’s content.”
 
 #### Identification with
 
-*“I have many of the same opinions as NAME.”
+* “I have many of the same opinions as NAME.”
 
-*“I usually make the same choices as NAME.”
+* “I usually make the same choices as NAME.”
 
 #### Interaction with
 
-*“NAME keeps me company when viewing their content.”
+* “NAME keeps me company when viewing their content.”
 
-*“NAME makes me feel as if I am with a friend.”
+* “NAME makes me feel as if I am with a friend.”
 
 #### Knowledge of 
 
-*“I seek out info to learn about NAME.”
+* “I seek out info to learn about NAME.”
 
-*“When I come across info about NAME I will search to learn more about them.”
+* “When I come across info about NAME I will search to learn more about them.”
 
 
 Adapted from the original 22-item PRISM scale: Boyd, Austin T., Jennifer Ann Morrow, and Louis M. Rocconi. "Development and validation of the parasocial relationship in social media survey." *The Journal of Social Media in Society* 11, no. 2 (2022): 192-208. 
