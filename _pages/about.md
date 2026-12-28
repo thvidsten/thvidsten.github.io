@@ -3,6 +3,8 @@ permalink: /about/
 title: "About"
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+I'm a 5th-year graduate student and PhD candidate in political science at the University of Minnesota - Twin Cities. My subfields are American politics and political methodology and I have a PhD minor in political psychology through the Center for the Study of Political Psychology. 
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+My research interests include understanding how social media influencers and podcasts serve as sources of political information, how parasocial relationships with these online personas impact political behavior, and what audiences think of receiving political content from traditionally "nonpolitical" sources. More generally, I am interested in political communication, how media shapes political interest and attitudes, experimental political science, and analyzing large bodies of text as data. 
+
+I am very proud to be a 3-time Political Science Department Bake Off Champion. Check out my winning [recipes!] (./recipes.html)
