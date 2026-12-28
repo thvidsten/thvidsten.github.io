@@ -5,7 +5,7 @@ layout: single
 author_profile: true
 ---
 
-![Loaded Baked Potato Scones](/assets/images/wafflemacarons.jpeg)
+![Loaded Baked Potato Scones](/assets/images/wafflemacarons.jpeg){: width="50%"}
 
 Scored a 93/100 at the 2026 Minnesota State Fair
 
