@@ -1,11 +1,13 @@
 main:
- - title: "Home"
-   url: /
+  - title: "Home"
+    url: /
+  - title: "About"
+    url: /about/
   - title: "C.V."
     url: /cv/
   - title: "Research"
     url: /research/
- # - title: "Data"
- #   url: /data/
+  - title: "Data"
+    url: /data/
   - title: "Recipes"
     url: /recipes/
