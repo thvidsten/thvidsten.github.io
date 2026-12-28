@@ -7,7 +7,7 @@ author_profile: true
 
 ### <span style="color: #665FD1;">Publications</span>
 
-1. Myers, C. Daniel and Hvidsten, Taylor. Who is the Party? The Effect of Counter-Stereotypical Partisan Exemplars on Inter-Party Stereotypes and Affect. *Political Behavior* (2024). [https://doi.org/10.1007/s11109-024-09991-1](https://doi.org/10.1007/s11109-024-09991-1)
+1. Myers, C. Daniel and Hvidsten, Taylor. "Who is the Party? The Effect of Counter-Stereotypical Partisan Exemplars on Inter-Party Stereotypes and Affect." *Political Behavior* (2024). [https://doi.org/10.1007/s11109-024-09991-1](https://doi.org/10.1007/s11109-024-09991-1)
 
 ### <span style="color: #665FD1;">Dissertation Chapters</span>
 
