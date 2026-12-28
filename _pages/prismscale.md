@@ -15,19 +15,27 @@ If you can't remember the person's name or username you may look it up or check 
 ### PRISM Scale Items
 
 #### Interest in
+
 *“I am interested in NAME.”
+
 *“I look forward to seeing NAME’s content.”
 
 #### Identification with
+
 *“I have many of the same opinions as NAME.”
+
 *“I usually make the same choices as NAME.”
 
 #### Interaction with
+
 *“NAME keeps me company when viewing their content.”
+
 *“NAME makes me feel as if I am with a friend.”
 
 #### Knowledge of 
+
 *“I seek out info to learn about NAME.”
+
 *“When I come across info about NAME I will search to learn more about them.”
 
 
