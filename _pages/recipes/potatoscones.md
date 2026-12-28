@@ -5,11 +5,10 @@ layout: single
 author_profile: true
 ---
 
-[← Back to all recipes](/recipes/)
-
-## Loaded Baked Potato Scones
 ![Loaded Baked Potato Scones](/assets/images/potatoscones.JPG)
+
 Scored a 87/100 at the 2026 Minnesota State Fair
+
 **Prep time:** 20 mins | **Cook time:** 20 mins | **Servings:** 8 scones
 
 **Ingredients**
@@ -36,4 +35,8 @@ Scored a 87/100 at the 2026 Minnesota State Fair
 5. Turn the dough out onto a lightly floured surface, and add any loose/dry bits to the center of the dough. Knead with your hands a few times until there are no more loose pieces. 
 6. Pat the dough into a 8x4 inch rectangle about 1 inch thick. Take one of the shorter sides and fold into the center like a letter, then fold the other short side to the middle. Pat into an 8x4 rectangle again and repeat the folding process. 
 7. Pat dough back into a slightly larger rectangle (about 9x5 inch) and, depending on how large you like them, cut into around 8 scones using a round, 2-in biscuit cutter or into squares. If using a biscuit cutter, knead any scraps together and punch out extras. They won’t be as nice-looking as the others, but they will be just as delicious!
-8. Transfer scones to parchment-lined baking sheet, brush tops with the melted butter, then sprinkle with flaky sea salt and more freshly ground black pepper. Bake until golden brown, about 16-18 minutes. 
+8. Transfer scones to parchment-lined baking sheet, brush tops with the melted butter, then sprinkle with flaky sea salt and more freshly ground black pepper. Bake until golden brown, about 16-18 minutes.
+
+
+[← Back to all recipes](/recipes/)
+
