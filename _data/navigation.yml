@@ -7,7 +7,7 @@ main:
     url: /cv/
   - title: "Research"
     url: /research/
-  - title: "Data"
-    url: /data/
   - title: "Recipes"
     url: /recipes/
+# - title: "Data"
+#    url: /data/
