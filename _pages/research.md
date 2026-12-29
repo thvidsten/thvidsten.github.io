@@ -13,7 +13,7 @@ author_profile: true
 
 **1. Is Politics a “Friend of the Pod”?: Incidental Exposure to Politics Across the Podcast Environment**
 
-[Read the working paper!](#)
+[Working paper coming soon!](#)
 
 This dissertation chapter uses topic modeling to identify common subjects of political discussion on both political and ostensibly nonpolitical podcasts surrounding the 2024 U.S. presidential election and how frequently they appear across different types of podcasts. I transcribe and analyze over 3 million English-language podcast full-length episodes from September 1, 2024 to December 1, 2024. *Presented at the 2026 Midwest Political Science Association meeting and the 2026 American Political Science Association meeting.*
 
