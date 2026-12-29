@@ -58,9 +58,9 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name: "Taylor Hvidsten, PhD Candidate in Political Science"
+  name: "Taylor Hvidsten, PhD Candidate"
   avatar: "/assets/images/Hvidsten.jpeg"
-  bio: "PhD Candidate at the University of Minnesota studying political communication and social media."
+  bio: "Hi! I'm a PhD Candidate in Political Science at the University of Minnesota studying political communication and social media. I will graduate in Spring 2028."
   links:
     - label: "Email"
       icon: "fa-solid fa-envelope fa-fw"
