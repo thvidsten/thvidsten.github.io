@@ -64,8 +64,8 @@ author:
   links:
     - label: "Email"
       icon: "fa-solid fa-envelope fa-fw"
-      url: "https://twitter.com/"
-   - label: "University Website"
+      url: "mailto:hvids017@umn.edu"
+    - label: "University of MN Webpage"
       icon: "fas fa-fw fa-link"
       url: "https://cla.umn.edu/about/directory/profile/hvids017#educational-background-&-specialties"
     - label: "GitHub"
